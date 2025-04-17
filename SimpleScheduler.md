@@ -36,7 +36,7 @@ Choose one or more entities from the dropdown, fill in the ON time (in 24-hour f
 - You can also choose to **disable a schedule**: the schedule will stay there, but it will not be executed until you enable it back. You can double-click on a row to quickly enable/disable the scheduler.
 - You can **organize schedulers in groups**, that can be expanded and collapsed as you like. You can open, close, drag, disable, rename, and delete them. Add a schedule to a group by dragging it over and remove it by dragging it out. If you delete a group, the schedulers inside the group will not be deleted.
 
-## Features
+### Features
 
 | **Entity** | **ON action** | **OFF action** | **Extra features**** |
 |:---|:---:|:---:|:-----|
@@ -117,7 +117,5 @@ You can delete it if it becomes too large, but be sure to stop the addon first.
 You can enable a verbose log by checking the box **debug mode** in the addon configuration.
 When enabled, the log file can easily become very large, so be sure to keep the debug mode on only the required time.
 
-### Last but not least
-If you want to convince me to stay up at night to work on this, just <a target="_blank" href="https://www.paypal.com/donate/?hosted_button_id=8FN58C8SM9LLW">buy me a beer 🍺</a> \
-You may say that regular people need coffee to do that. Well, I'm not a regular person.
+
 
