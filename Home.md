@@ -87,7 +87,7 @@ This addon does not allow the addition or configuration of a notifier. This oper
 # Frontend switch to enable/disable (with MQTT)
 If you want to enable/disable schedulers in the front end and/or automation, you can achieve that through MQTT.
 This feature is disabled by default because it requires a working MQTT server (broker) and Home Assistant MQTT integration.
-Take a look at the [MQTT.MD](https://github.com/arthurdent75/SimpleScheduler/blob/master/asset/MQTT.MD "MQTT.MD") file to know more. 
+Take a look at the [page](wiki/MQTT-Configuration)to know more. 
 
 # Retry on unavailable
 By default, SimpleScheduler will retry 3 times if an entity is unavailable. The first retry attempt happens after 5 seconds, then every minute. You can change the number of retries in the addon options.
