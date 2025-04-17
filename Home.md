@@ -15,7 +15,7 @@ You can add the URL of this page in your "add-on store" as a new repository:\
 Click *Check for updates* and you will find the add-on "Simple Scheduler" listed.
 
 If you are not using a supervised installation, you can run the addon as a standalone docker.
-Take a look here: [docker_install.MD](https://github.com/arthurdent75/SimpleScheduler/blob/master/asset/docker_install.MD "docker_install.MD")
+Take a look [here](wiki/Standalone-Docker) 
 
 # Type of scheduler
 
