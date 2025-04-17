@@ -5,7 +5,7 @@ You can keep all the schedules in one place and add/change them in a few clicks,
 
 ![SimpleScheduler](https://raw.githubusercontent.com/arthurdent75/SimpleScheduler/master/asset/logo.png)
 
-### Installation
+# Installation
 Add the repository and then the addon by clicking on the badges:\
 [<img src="https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg">](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Farthurdent75%2FSimpleScheduler) \
 [<img src="https://my.home-assistant.io/badges/supervisor_addon.svg">](https://my.home-assistant.io/redirect/supervisor_addon/?addon=00185a40_simplescheduler) \
@@ -80,7 +80,7 @@ If the template returns '*on*', '*open*', '*home*', '*armed*', '*1*', and so on,
 If the template expression has syntax errors it will be considered 'false', and it will be reported in the addon log.\
 Use the template render utility in Developer Tools to test the condition before putting it into the scheduler.
 
-### Failure notification 
+# Failure notification 
 If a schedule was not able to execute the action, it can send you a notification, using one of the notifier available in your setup. You can activate it in the addon configuration by selecting a notifier from the **notify on error** dropdown, otherwise you must select the entry "*disabled*". Choose the native notifier "*persistent_notification*" to receive the  message in frontend. 
 This addon does not allow the addition or configuration of a notifier. This operation must be performed in Home Assistant. More info here: https://www.home-assistant.io/integrations/notify/
 
