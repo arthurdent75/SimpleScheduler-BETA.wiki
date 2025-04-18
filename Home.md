@@ -7,26 +7,30 @@ You can keep all the schedules in one place and add/change them in a few clicks,
 
 # Installation
 Add the repository and then the addon by clicking on the badges:\
+\
 [<img src="https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg">](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Farthurdent75%2FSimpleScheduler) \
+\
 [<img src="https://my.home-assistant.io/badges/supervisor_addon.svg">](https://my.home-assistant.io/redirect/supervisor_addon/?addon=00185a40_simplescheduler) \
+\
 If something goes wrong, you can install it manually.\
 You can add the URL of this page to your "add-on store" as a new repository:\
 *Settings > Add-ons > ADD-ON STORE button in bottom right corner >  three dots in top right corner > Repositories*\
-Click *Check for updates* and you will find the add-on "Simple Scheduler" listed.
+Click *Check for updates* and you will find the add-on "Simple Scheduler" listed.\
+There is a video guide [here](https://www.youtube.com/watch?v=fmSLn7eb1Ts)
 
 If you are not using a supervised installation, you can run the addon as a standalone Docker.
 Take a look [here](wiki/Standalone-Docker) 
 
-# Type of scheduler
+
+# How to use it
+The add-on is very easy and intuitive (or, at least, that's the goal)\
+Once installed, open the GUI, click on the round plus button in the top left, and choose your schedule type.\
 
 There are three kinds of schedulers:
 - **Daily**: you can set an ON/OFF time (or a list of them) and then you choose on which weekdays you want to enable them.
 - **Weekly**: you can set a different ON/OFF time (or list of them) for every single day of the week.
 - **Recurring**: you can set a recurring ON/OFF (FROM hh:mm TO hh:mm EVERY n MINUTES) and choose on which weekdays you want to enable them.
 
-# How to use it
-The add-on is very easy and intuitive (or, at least, that's the goal)\
-Once installed, open the GUI, click on the round plus button in the top left, and choose your schedule type.\
 Choose one or more entities from the dropdown, fill in the ON time (in 24-hour format with leading zero, as suggested), and select the weekdays. Do the same for the OFF time and click "save".
 
 - You can set **multiple times** in the same scheduler: just enter them in the ON/OFF field separated by spaces.  
@@ -51,7 +55,7 @@ Choose one or more entities from the dropdown, fill in the ON time (in 24-hour f
 | input_button | PRESS | - |  |
 | vacuum | START | HOME |  |
 | media_player | ON | OFF |  |
-| script | RUN | STOP |  **Parameters**<br>*send parameters (JSON) to the script* <br>`hh:mm>J{"field 1":"value 1",...,"field n":"value n",}` |
+| script | RUN | STOP |  **Parameters**<br>*send parameters (JSON) to the script* <br>`hh:mm>J{"field 1":"value 1",...,"field n":"value n"}` |
 | scene | ON | - |  |
 | camera | ON | OFF |  |
 | automation | ENABLE | DISABLE |  |
